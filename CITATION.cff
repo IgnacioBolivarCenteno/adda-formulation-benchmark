@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these results or this code, please cite this repository."
+title: "ADDA formulation benchmark: DDA formulations for homogeneous spheres against Mie theory"
+authors:
+  - family-names: "Bolívar Centeno"
+    given-names: "Ignacio"
+date-released: 2026-12-18
+repository-code: "https://github.com/IgnacioBolivarCenteno/adda-formulation-benchmark"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - discrete dipole approximation
+  - ADDA
+  - light scattering
+  - Mie theory
+  - benchmark

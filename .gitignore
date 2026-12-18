@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# ADDA source checkout and build (made by scripts/build_adda.sh)
+vendor/
+bin/
+
+# Raw ADDA run folders (large; the summary tables are kept in results/)
+runs/
+
+# macOS
+.DS_Store
+
+# Secrets
+.env
+
+# Local assistant settings
+.claude/

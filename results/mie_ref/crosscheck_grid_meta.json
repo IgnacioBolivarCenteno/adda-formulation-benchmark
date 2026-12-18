@@ -1,0 +1,396 @@
+{
+  "created_utc": "2026-11-06T20:35:03Z",
+  "command": ".venv/bin/python scripts/mie_ref.py --x 1 2 3 5 7 10 12 15 --m 1.05 1.33 1.5 2 3+0.1j 1.5+0.5j --ntheta 180 --name crosscheck_grid",
+  "python": "3.15.0",
+  "numpy": "2.5.4",
+  "miepython": "3.3.1",
+  "reference_code": "scripts/mie_bh.py (Bohren and Huffman 1983 BHMIE recurrences)",
+  "crosscheck_code": "miepython: efficiencies_mx(conj m, x); S1_S2(conj m, x, mu, norm='wiscombe') conjugated; phase_matrix(conj m, x, mu, norm='wiscombe') with S34 sign flipped",
+  "conventions": "ADDA = Bohren and Huffman: exp(-i omega t); m = n + ik, k >= 0; far field exp(ikr)/(-ikr) [S2 S3; S4 S1]; Mueller elements B&H Eq. 3.16, dimensionless, not normalized (dCsca/dOmega = S11/k^2); theta in degrees from the incident direction; Q = C/(pi a^2)",
+  "difference_definitions": {
+    "*_rel": "|bh - mp| / |mp|",
+    "qabs_diff_over_qext": "|qabs_bh - qabs_mp| / qext_mp (qabs is 0 up to rounding for real m)",
+    "s12/s33/s34_diff_over_s11": "|bh - mp| / s11_mp (these elements cross zero)",
+    "s1_rel, s2_rel": "|S_bh - S_mp| / |S_mp| (complex)"
+  },
+  "angle_grid": {
+    "type": "adda_ntheta",
+    "ntheta": 180,
+    "rule": "theta_i = i*180/ntheta (ADDA src/CalculateE.c), printed by ADDA with %.2f"
+  },
+  "n_angles": 181,
+  "cases": [
+    {
+      "case": 0,
+      "x": 1.0,
+      "m_re": 1.05,
+      "m_im": 0.0
+    },
+    {
+      "case": 1,
+      "x": 1.0,
+      "m_re": 1.33,
+      "m_im": 0.0
+    },
+    {
+      "case": 2,
+      "x": 1.0,
+      "m_re": 1.5,
+      "m_im": 0.0
+    },
+    {
+      "case": 3,
+      "x": 1.0,
+      "m_re": 2.0,
+      "m_im": 0.0
+    },
+    {
+      "case": 4,
+      "x": 1.0,
+      "m_re": 3.0,
+      "m_im": 0.1
+    },
+    {
+      "case": 5,
+      "x": 1.0,
+      "m_re": 1.5,
+      "m_im": 0.5
+    },
+    {
+      "case": 6,
+      "x": 2.0,
+      "m_re": 1.05,
+      "m_im": 0.0
+    },
+    {
+      "case": 7,
+      "x": 2.0,
+      "m_re": 1.33,
+      "m_im": 0.0
+    },
+    {
+      "case": 8,
+      "x": 2.0,
+      "m_re": 1.5,
+      "m_im": 0.0
+    },
+    {
+      "case": 9,
+      "x": 2.0,
+      "m_re": 2.0,
+      "m_im": 0.0
+    },
+    {
+      "case": 10,
+      "x": 2.0,
+      "m_re": 3.0,
+      "m_im": 0.1
+    },
+    {
+      "case": 11,
+      "x": 2.0,
+      "m_re": 1.5,
+      "m_im": 0.5
+    },
+    {
+      "case": 12,
+      "x": 3.0,
+      "m_re": 1.05,
+      "m_im": 0.0
+    },
+    {
+      "case": 13,
+      "x": 3.0,
+      "m_re": 1.33,
+      "m_im": 0.0
+    },
+    {
+      "case": 14,
+      "x": 3.0,
+      "m_re": 1.5,
+      "m_im": 0.0
+    },
+    {
+      "case": 15,
+      "x": 3.0,
+      "m_re": 2.0,
+      "m_im": 0.0
+    },
+    {
+      "case": 16,
+      "x": 3.0,
+      "m_re": 3.0,
+      "m_im": 0.1
+    },
+    {
+      "case": 17,
+      "x": 3.0,
+      "m_re": 1.5,
+      "m_im": 0.5
+    },
+    {
+      "case": 18,
+      "x": 5.0,
+      "m_re": 1.05,
+      "m_im": 0.0
+    },
+    {
+      "case": 19,
+      "x": 5.0,
+      "m_re": 1.33,
+      "m_im": 0.0
+    },
+    {
+      "case": 20,
+      "x": 5.0,
+      "m_re": 1.5,
+      "m_im": 0.0
+    },
+    {
+      "case": 21,
+      "x": 5.0,
+      "m_re": 2.0,
+      "m_im": 0.0
+    },
+    {
+      "case": 22,
+      "x": 5.0,
+      "m_re": 3.0,
+      "m_im": 0.1
+    },
+    {
+      "case": 23,
+      "x": 5.0,
+      "m_re": 1.5,
+      "m_im": 0.5
+    },
+    {
+      "case": 24,
+      "x": 7.0,
+      "m_re": 1.05,
+      "m_im": 0.0
+    },
+    {
+      "case": 25,
+      "x": 7.0,
+      "m_re": 1.33,
+      "m_im": 0.0
+    },
+    {
+      "case": 26,
+      "x": 7.0,
+      "m_re": 1.5,
+      "m_im": 0.0
+    },
+    {
+      "case": 27,
+      "x": 7.0,
+      "m_re": 2.0,
+      "m_im": 0.0
+    },
+    {
+      "case": 28,
+      "x": 7.0,
+      "m_re": 3.0,
+      "m_im": 0.1
+    },
+    {
+      "case": 29,
+      "x": 7.0,
+      "m_re": 1.5,
+      "m_im": 0.5
+    },
+    {
+      "case": 30,
+      "x": 10.0,
+      "m_re": 1.05,
+      "m_im": 0.0
+    },
+    {
+      "case": 31,
+      "x": 10.0,
+      "m_re": 1.33,
+      "m_im": 0.0
+    },
+    {
+      "case": 32,
+      "x": 10.0,
+      "m_re": 1.5,
+      "m_im": 0.0
+    },
+    {
+      "case": 33,
+      "x": 10.0,
+      "m_re": 2.0,
+      "m_im": 0.0
+    },
+    {
+      "case": 34,
+      "x": 10.0,
+      "m_re": 3.0,
+      "m_im": 0.1
+    },
+    {
+      "case": 35,
+      "x": 10.0,
+      "m_re": 1.5,
+      "m_im": 0.5
+    },
+    {
+      "case": 36,
+      "x": 12.0,
+      "m_re": 1.05,
+      "m_im": 0.0
+    },
+    {
+      "case": 37,
+      "x": 12.0,
+      "m_re": 1.33,
+      "m_im": 0.0
+    },
+    {
+      "case": 38,
+      "x": 12.0,
+      "m_re": 1.5,
+      "m_im": 0.0
+    },
+    {
+      "case": 39,
+      "x": 12.0,
+      "m_re": 2.0,
+      "m_im": 0.0
+    },
+    {
+      "case": 40,
+      "x": 12.0,
+      "m_re": 3.0,
+      "m_im": 0.1
+    },
+    {
+      "case": 41,
+      "x": 12.0,
+      "m_re": 1.5,
+      "m_im": 0.5
+    },
+    {
+      "case": 42,
+      "x": 15.0,
+      "m_re": 1.05,
+      "m_im": 0.0
+    },
+    {
+      "case": 43,
+      "x": 15.0,
+      "m_re": 1.33,
+      "m_im": 0.0
+    },
+    {
+      "case": 44,
+      "x": 15.0,
+      "m_re": 1.5,
+      "m_im": 0.0
+    },
+    {
+      "case": 45,
+      "x": 15.0,
+      "m_re": 2.0,
+      "m_im": 0.0
+    },
+    {
+      "case": 46,
+      "x": 15.0,
+      "m_re": 3.0,
+      "m_im": 0.1
+    },
+    {
+      "case": 47,
+      "x": 15.0,
+      "m_re": 1.5,
+      "m_im": 0.5
+    }
+  ],
+  "largest_difference": {
+    "qext": {
+      "max": 4.686714902024781e-14,
+      "x": 15.0,
+      "m": "2.0+0.0j"
+    },
+    "qsca": {
+      "max": 4.686714902024781e-14,
+      "x": 15.0,
+      "m": "2.0+0.0j"
+    },
+    "qabs (diff/qext)": {
+      "max": 8.218070099185962e-15,
+      "x": 7.0,
+      "m": "3.0+0.1j"
+    },
+    "g": {
+      "max": 6.98077652399029e-14,
+      "x": 15.0,
+      "m": "2.0+0.0j"
+    },
+    "qback": {
+      "max": 3.425151837721248e-13,
+      "x": 7.0,
+      "m": "3.0+0.1j"
+    },
+    "s11": {
+      "max": 2.3997605154121905e-12,
+      "x": 15.0,
+      "m": "2.0+0.0j",
+      "theta_deg": 145.0
+    },
+    "s12 (diff/s11)": {
+      "max": 1.6835336202412274e-12,
+      "x": 15.0,
+      "m": "2.0+0.0j",
+      "theta_deg": 146.0
+    },
+    "s33 (diff/s11)": {
+      "max": 1.2954358640790656e-12,
+      "x": 15.0,
+      "m": "2.0+0.0j",
+      "theta_deg": 145.0
+    },
+    "s34 (diff/s11)": {
+      "max": 2.5607234431525977e-12,
+      "x": 15.0,
+      "m": "2.0+0.0j",
+      "theta_deg": 144.0
+    },
+    "S1": {
+      "max": 2.3388259375854324e-12,
+      "x": 15.0,
+      "m": "2.0+0.0j",
+      "theta_deg": 148.0
+    },
+    "S2": {
+      "max": 2.9885298447450576e-12,
+      "x": 15.0,
+      "m": "2.0+0.0j",
+      "theta_deg": 144.0
+    }
+  },
+  "truncation_estimate": {
+    "definition": "largest relative change of the reference (mie_bh) when 10 terms are added to n_stop = int(x + 4 x^(1/3) + 2); trunc_q is the largest over qext, qsca, g, qback, trunc_s11 the largest over angles; not part of the tolerance check",
+    "largest": {
+      "qext, qsca, g, qback": {
+        "max": 4.433014333633591e-09,
+        "x": 15.0,
+        "m": "3.0+0.1j"
+      },
+      "s11": {
+        "max": 4.433015747705136e-09,
+        "x": 15.0,
+        "m": "3.0+0.1j"
+      }
+    }
+  },
+  "tolerance": 1e-10,
+  "within_tolerance": true,
+  "files": [
+    "crosscheck_grid_integral.csv",
+    "crosscheck_grid_angular.csv.gz"
+  ]
+}
