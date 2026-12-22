@@ -156,8 +156,8 @@ Finished on 2026-11-16. It has not been reviewed by the ADDA maintainers or by a
 
 ## Use of AI
 
-The runs, code and checks were made by AI agents (Claude, by Anthropic) under my direction and cross-checked by
-separately written programs.
+The code, runs and analysis were done by Claude (Anthropic) under my direction, and cross-checked with separately
+written programs.
 
 ## Licence
 
